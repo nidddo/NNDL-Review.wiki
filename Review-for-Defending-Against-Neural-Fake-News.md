@@ -52,7 +52,7 @@ This paper **evaluates** the GROVER generator from 2 perspectives. One is based 
 
 [^1]: "Propaganda" in Longman Dictionary: Information which is <u>false</u> or which emphasizes just <u>one part</u> of a situation.
 
-[^2]: A language modeling problem: the probability of a document $\pmb x$​​ is the product of the conditional probability of generating each token $x_i$​​ given previous tokens: $p(\pmb x)=\prod_{i=1}^Np(x_i|x_1...x_{i-1})$
+[^2]: A language modeling problem: the probability of a document $\pmb x$​​ is the product of the conditional probability of generating each token $x_i$​​ given previous tokens: $p(\pmb x)=\prod_{i=1}^N p(x_i|x_1...x_{i-1})$
 
 [^3]: There's 2 generating senarios: unconditional setting(without provided metadata) and conditional setting(with all metadata).
 
